@@ -1,0 +1,40 @@
+.ImageText {
+  .image-text-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem; // spacing between image and text
+
+    .image-wrapper {
+      flex: 1;
+      img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        display: block;
+        object-fit: cover;
+      }
+    }
+
+    .text-wrapper {
+      flex: 1;
+      h3 {
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: #333;
+      }
+    }
+  }
+
+  // Responsive for mobile
+  @media (max-width: 768px) {
+    .image-text-wrapper {
+      flex-direction: column; // stack vertically
+      text-align: center;
+
+      .image-wrapper {
+        margin-bottom: 1rem;
+      }
+    }
+  }
+}
